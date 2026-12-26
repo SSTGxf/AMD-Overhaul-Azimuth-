@@ -1,5 +1,12 @@
 # AMD-Overhaul-Azimuth-
 
+<p align="center">
+  <img src="https://img.shields.io/badge/TYPE-Proxy-17b8a6?style=for-the-badge" alt="TYPE Proxy" />
+  <img src="https://img.shields.io/badge/GAME-FH2-64748b?style=for-the-badge" alt="GAME FH2" />
+  <img src="https://img.shields.io/badge/API-D3D12-2563eb?style=for-the-badge" alt="API D3D12" />
+  <img src="https://img.shields.io/badge/GPU-AMD%20RDNA-22c55e?style=for-the-badge" alt="GPU AMD RDNA" />
+</p>
+
 A drop-in D3D12 proxy for Forza Horizon 2 on Azimuth, tuned for AMD RDNA GPUs.
 
 V2 carried the patch on async compute and PSO caching. V3 is the full overhaul, worked in phases with a measurement gate on every idea — if an idea fails its measurement, it gets cut, not forced in.
